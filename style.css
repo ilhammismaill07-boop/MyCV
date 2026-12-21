@@ -1,0 +1,196 @@
+/* Sets the overall font, background and spacing */
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: darkslategray;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+}
+
+/* Styles the main header */
+header {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* Styles the main heading */
+h1 {
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+/* Styles the subtitles in the header */
+.subtitle {
+    color: lightblue;
+    font-size: 19px;
+    margin: 5px 0;
+}
+
+/* Styles the navigation bar */
+nav {
+    background-color: darkslateblue;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Styles the navigation links */
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 12px;
+}
+
+/* Changes the appearance of links when hovered over */
+nav a:hover {
+    color: lightblue;
+    text-decoration: underline;
+}
+
+/* Controls the width of the main content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Gives each CV section a consistent appearance */
+.cv-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px lightgray;
+}
+
+/* Styles the section headings */
+h2 {
+    color: midnightblue;
+    font-size: 26px;
+    border-bottom: 2px solid steelblue;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Styles the smaller headings */
+h3 {
+    color: darkslateblue;
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+
+/* Adds spacing between paragraphs */
+p {
+    margin: 10px 0;
+}
+
+/* Separates education and experience entries */
+article {
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+/* Removes the border from the last entry */
+article:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Styles the dates */
+.date {
+    color: dimgray;
+    font-size: 14px;
+    font-style: italic;
+    margin: 5px 0;
+}
+
+/* Styles the lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Places personal and technical skills side by side */
+.skills-container {
+    display: flex;
+    gap: 20px;
+}
+
+/* Styles each skills group */
+.skill-group {
+    background-color: aliceblue;
+    flex: 1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Removes extra spacing above the skill headings */
+.skill-group h3 {
+    margin-top: 0;
+}
+
+/* Highlights the achievements section */
+#achievements {
+    border-left: 5px solid steelblue;
+}
+
+/* Styles the contact links */
+#contact a {
+    color: darkslateblue;
+    text-decoration: none;
+    overflow-wrap: break-word;
+}
+
+/* Underlines contact links when hovered over */
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Styles the footer */
+footer {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Adjusts the layout for smaller screens */
+@media screen and (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .cv-section {
+        padding: 20px;
+    }
+
+    nav a {
+        margin: 5px 8px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+}
